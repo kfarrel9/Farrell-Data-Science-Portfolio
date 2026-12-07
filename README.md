@@ -32,7 +32,6 @@ A Jupyter Notebook that uses Python and Pandas to clean and reorganzie data from
 
 ## Organization
 As I add projects, I plan to organize this repository into folders for:
-- EDA
-- Data Visualizations
-- Models
+- Streamlit Projects
+- Data Cleaning and Data Analysis Projects
 - Other Course Projects
