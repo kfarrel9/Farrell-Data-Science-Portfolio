@@ -1,7 +1,18 @@
 # Tidy Data Project: 2008 Olympic Medalists
 
 ### Project Overview
-The goal of this project is to clean/ reorganzie data from the 2008 Olympics using Python and Pandas. The original dataset contains medalists names and seperate columns for difference sports and genders. By applying tidy data principles, I restructed the dataset to make it easier to analyze by sport type, medal types and genders. Pivot tables and visulatzations are used to explore patterns in the cleaned data.
+The goal of this project is to apply tidy data principles to the 2008 Olympic Medalists dataset using Python and Pandas. The original dataset contains 1,875 rows and 71 columns, with gender and sport information combined across multiple columns, making comparisons difficult.
+
+By reshaping and cleaning the original dataset, it made the dataset easier to analyze by four main variable names: medalist name, medal type, gender, and sport. Pivot tables and visualizations are used to explore patterns in the cleaned data.
+
+The project demonstrates how effective data cleaning and organization can improve the interpretability and efficacy of data analysis.
+
+### Tools and Skills
+- Python
+- Pandas
+- Jupyter Notebook
+- Data cleaning and transformation
+- Pivot tables and data visualization
 
 ### Original Dataset
 
