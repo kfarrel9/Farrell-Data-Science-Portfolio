@@ -77,7 +77,7 @@ Now that gender and sport were stored in separate columns, the original Gender_S
 .sort_values() was used to put the dataset back into alphabetical order by medalist name.
 
 
-### Data Analysis and Visualizations
+### Data Analysis
 After cleaning the dataset, I created two pivot tables using the count aggregation function to compare medal entries by sport, medal type, and gender.
 
 #### Pivot Table 1: Medal Entries by Sport Type and Medal Type
@@ -90,21 +90,24 @@ Next, I wanted to compare the number of male and female entries across Olympic s
 ## Results and Visualization
 
 ### Visualization 1: Top 10 Olympic Sports by Medal Enteries
+
 To see which sports had the most medal entries, I used .value_counts() to count the entries for each sport. Then, I created a bar chart of the ten sports with the highest counts. This visualization allows for a comparison of medal enteries across the most commonly won sports.
 
-**Visual 1 Interpretations**
+**Interpretations**
 Athletics had the highest number of medal enteries in the dataset, followed closely by rowing and swimming. Tehse sports all include multiple events, which may contribute to explaining their higher medal counts. The graph also shows the variability of medal enteries across various Olympic sports.
 
 ### Visualization 2: Medal Types Across the Top Sports
+
 After identifying the ten sports with the highest number of medal enteries, I wanted to look more closely at how gold, silver, and bronze medals were distributed within these sports. Using the first pivot table, I created a grouped bar chart to compare the three medal types within each sport.
 
-**Visualization 2 Interpretations**
+**Interpretations**
 Athletics had the highest number of enteries across all three medal types. For most sports, the number of gold, silver, and bronze entries were relatively similar, althought there were some slight differences. These differecnes could be explained by team sizes and the number of medal events that each sport has.
 
 ### Visualization 3: Medal Entries by Sport and Gender
+
 For the visualization, I used the second pivot table to creaet a heatmap comparing male and female medal entries across the top ten sports. The reason a heatmap was selected for the visualization of this data is becasue the different shades of reds make it very easy to see which sports have higher or lower medal amounts for each gender.
 
-**Visualization 3 Interpretations**
+**Interpretations**
 The heatmap shows differences in male and female medal entries across the top ten sports. Some sports had similar numbers of entries for both genders, such as athletics and association football; however, other sports had much larger differences. These differences could be related to the opportunities offered throughout the sports to the different genders, therefore, it is not fair to assume that the medal count differeces between genders is due to athletic performance alone.
 
 ### Key Findings and Limitations
