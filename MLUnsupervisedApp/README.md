@@ -1,6 +1,6 @@
 # Machine Learning Streamlit App
 
-## TLDR (Too Long. Didn't Read)
+## TLDR (Too Long; Didn't Read)
 
 ## Project Overview
 
