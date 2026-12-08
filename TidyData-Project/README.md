@@ -4,6 +4,10 @@
 
 71 columns turned into 4! This project transforms a messy 2008 Olympic Medalists dataset into an organized, analysis-ready format using Python and Pandas. The cleaned data is then used to explore medal distribution across sports, genders, and medal types.
 
+<p align="center">
+  <img src="images/olympics_image.png" width="300" alt="Olympic Medals">
+</p>
+
 ## Project Overview
 The goal of this project is to apply tidy data principles to the 2008 Olympic Medalists dataset using Python and Pandas. The original dataset contains 1,875 rows and 71 columns, with gender and sport information combined across multiple columns, making comparisons difficult.
 
