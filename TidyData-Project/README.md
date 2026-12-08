@@ -1,5 +1,9 @@
 # Tidy Data Project: 2008 Olympic Medalists
 
+## TLDR (Too Long. Didn't Read)
+
+71 columns turned into 4! This project transforms a messy 2008 Olympic Medalists dataset into an organized, analysis-ready format using Python and Pandas. The cleaned data is then used to explore medal distribution across sports, genders, and medal types.
+
 ## Project Overview
 The goal of this project is to apply tidy data principles to the 2008 Olympic Medalists dataset using Python and Pandas. The original dataset contains 1,875 rows and 71 columns, with gender and sport information combined across multiple columns, making comparisons difficult.
 
@@ -8,8 +12,8 @@ By reshaping and cleaning the original dataset, it made the dataset easier to an
 The project demonstrates how effective data cleaning and organization can improve the interpretability and efficacy of data analysis.
 
 ## Project Access
-
-Link
+- [View the Jupyter Notebook](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/blob/main/TidyData-Project/code.ipynb)
+- [View the Dataset](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/blob/main/TidyData-Project/olympics_08_medalists.csv)
 
 ## Project Features
 
@@ -52,7 +56,6 @@ Now that gender and sport were stored in separate columns, the original Gender_S
 #### Sorting the Cleaned Data
 
 .sort_values() was used to put the dataset back into alphabetical order by medalist name.
-
 
 ## Methodology
 
@@ -101,7 +104,7 @@ This project shows how tidy data principles can be used to reorganize a dataset 
 5. Save olympics_08_medalists.csv in same folder as the code.
 6. Run the code
 
-## Libraries/ Tools and Skills
+## Libraries and Skills
 
 - Python
 - Pandas
@@ -114,4 +117,3 @@ This project shows how tidy data principles can be used to reorganize a dataset 
 - [2008 Olympic Medalists Dataset](https://edjnet.github.io/OlympicsGoNUTS/2008/)
 - [Pandas Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
 
-## TLDR
