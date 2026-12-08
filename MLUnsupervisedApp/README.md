@@ -1,30 +1,21 @@
 # Machine Learning Streamlit App
 
+## TLDR (Too Long. Didn't Read)
+
 ## Project Overview
 
+## Project Access
 
-### Streamlit App Access
+## Project Features
 
+## Data and Data Preparation
 
-### How to Use the App
+## Methodology
 
+## Results and Visualization
 
-### Data Preparation
+## How to Run Locally
 
+## Libraries and Skills
 
-
-### Machine Learning Model
-
-
-#### Hyperparameters
- 
-### Model Evaluation
-
-### How to Run the App Locally
-
-
-### Libraries Used
-
-
-
-### References
+## References
