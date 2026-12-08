@@ -78,10 +78,10 @@ Next, I wanted to compare the number of male and female entries across Olympic s
 To see which sports had the most medal entries, I used .value_counts() to count the entries for each sport. Then, I created a bar chart of the ten sports with the highest counts. This visualization allows for a comparison of medal enteries across the most commonly won sports.
 
 **Visual 1 Interpretations**
-Athletcis had the highest number of medal enteries in the dataset, followed closely by rowing and swimming. Tehse sports all include multiple events, which may contribute to explaining their higher medal counts. The graph also shows the variability of medal enteries across various Olympic sports.
+Athletics had the highest number of medal enteries in the dataset, followed closely by rowing and swimming. Tehse sports all include multiple events, which may contribute to explaining their higher medal counts. The graph also shows the variability of medal enteries across various Olympic sports.
 
 ### Visualization 2: Medal Types Across the Top Sports
-After identifyinf the ten sports with the highest number of medal enteries, I wanted to look more closely at how gold, silver, and bronze medals were distributed within these sports. Using the first pivot table, I created a grouped bar chart to compare the three medal types within each sport.
+After identifying the ten sports with the highest number of medal enteries, I wanted to look more closely at how gold, silver, and bronze medals were distributed within these sports. Using the first pivot table, I created a grouped bar chart to compare the three medal types within each sport.
 
 **Visualization 2 Interpretations**
 Athletics had the highest number of enteries across all three medal types. For most sports, the number of gold, silver, and bronze entries were relatively similar, althought there were some slight differences. These differecnes could be explained by team sizes and the number of medal events that each sport has.
@@ -99,8 +99,6 @@ This project shows how tidy data principles can be used to reorganize a dataset 
 
 ## How to Run Locally
 
-### How to Run the Project
-
 #### Instructions
 1. Download the GitHub repository
 2. Open the TidyData-Project folder in VS Code
@@ -111,11 +109,22 @@ This project shows how tidy data principles can be used to reorganize a dataset 
 
 ## Libraries and Skills
 
-- Python
-- Pandas
+### Libraries Used
+
+| Library | Purpose |
+|---------|---------|
+| Pandas | Data cleaning, reshaping, and aggregation |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization and heatmaps |
+
+### Technical Skills
+- Python programming
 - Jupyter Notebook
+- Tidy data principles
 - Data cleaning and transformation
-- Pivot tables and data visualization
+- Exploratory data analysis
+- Pivot tables
+- Data visualization
 
 ## References
 - [Wickham, Hadley (2014). Tidy Data](https://vita.had.co.nz/papers/tidy-data.pdf)
