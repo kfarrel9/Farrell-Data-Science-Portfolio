@@ -1,6 +1,6 @@
 # Machine Learning Streamlit App
 
-## TLDR (Too Long. Didn't Read)
+## TLDR (Too Long; Didn't Read)
 
 Making predictions, one dataset at a time! This interactive Streamlit app allows users to upload a dataset, train a Decision Tree Classifier, adjust hyperparameters, and explore how well the model makes predictions through performance metrics and visualizations.
 
