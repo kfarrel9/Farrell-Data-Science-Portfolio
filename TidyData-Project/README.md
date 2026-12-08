@@ -1,18 +1,19 @@
 # Tidy Data Project: 2008 Olympic Medalists
 
-### Project Overview
+## Project Overview
 The goal of this project is to apply tidy data principles to the 2008 Olympic Medalists dataset using Python and Pandas. The original dataset contains 1,875 rows and 71 columns, with gender and sport information combined across multiple columns, making comparisons difficult.
 
 By reshaping and cleaning the original dataset, it made the dataset easier to analyze by four main variable names: medalist name, medal type, gender, and sport. Pivot tables and visualizations are used to explore patterns in the cleaned data.
 
 The project demonstrates how effective data cleaning and organization can improve the interpretability and efficacy of data analysis.
 
-### Tools and Skills
-- Python
-- Pandas
-- Jupyter Notebook
-- Data cleaning and transformation
-- Pivot tables and data visualization
+## Project Access
+
+Link
+
+## Project Features
+
+## Data and Data Preperation
 
 ### Original Dataset
 
@@ -52,6 +53,11 @@ Now that gender and sport were stored in separate columns, the original Gender_S
 
 .sort_values() was used to put the dataset back into alphabetical order by medalist name.
 
+
+## Methodology
+
+## Results and Visualization
+
 ### Data Analysis and Visualizations
 After cleaning the dataset, I created two pivot tables using the count aggregation function to compare medal entries by sport, medal type, and gender.
 
@@ -79,6 +85,12 @@ For the visualization, I used the second pivot table to creaet a heatmap compari
 #### Visualization 3 Interpretations
 The heatmap shows differences in male and female medal entries across the top ten sports. Some sports had similar numbers of entries for both genders, such as athletics and association football; however, other sports had much larger differences. These differences could be related to the opportunities offered throughout the sports to the different genders, therefore, it is not fair to assume that the medal count differeces between genders is due to athletic performance alone.
 
+### Conclusions
+
+This project shows how tidy data principles can be used to reorganize a dataset so that it is easier to work with and analyze. By melting the original Olympic dataset, removing null values, and seperating gender and sport into their own columns, useful pivot tabels and visualizations were able to be created. These visualizations showed which sports had the highest number of medal enteries, and showed how medal enteries varied by gender across various sports. However, this dataset records individual athlete medal entries which means that every member on a team sport was recorded to earn a medal. This could potentially lead to a skewed medal count for team sports. A more useful dataset would include only the unique Olympic medals awarded.
+
+## How to Run Locally
+
 ### How to Run the Project
 
 #### Instructions
@@ -89,11 +101,17 @@ The heatmap shows differences in male and female medal entries across the top te
 5. Save olympics_08_medalists.csv in same folder as the code.
 6. Run the code
 
-### Conclusions
+## Libraries/ Tools and Skills
 
-This project shows how tidy data principles can be used to reorganize a dataset so that it is easier to work with and analyze. By melting the original Olympic dataset, removing null values, and seperating gender and sport into their own columns, useful pivot tabels and visualizations were able to be created. These visualizations showed which sports had the highest number of medal enteries, and showed how medal enteries varied by gender across various sports. However, this dataset records individual athlete medal entries which means that every member on a team sport was recorded to earn a medal. This could potentially lead to a skewed medal count for team sports. A more useful dataset would include only the unique Olympic medals awarded.
+- Python
+- Pandas
+- Jupyter Notebook
+- Data cleaning and transformation
+- Pivot tables and data visualization
 
-### References
+## References
 - [Wickham, Hadley (2014). Tidy Data](https://vita.had.co.nz/papers/tidy-data.pdf)
 - [2008 Olympic Medalists Dataset](https://edjnet.github.io/OlympicsGoNUTS/2008/)
 - [Pandas Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
+
+## TLDR
