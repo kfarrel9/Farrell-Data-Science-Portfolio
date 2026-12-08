@@ -7,11 +7,9 @@ This repository serves as my Data Science portfolio for Fall 2026. It will conta
 
 ### Streamlit Projects
 
-#### Palmer Penguins Streamlit App
+#### Unsupervised Streamlit App
 
-An interactive Streamlit app that allows users to explore Adelie, Chinstrap, and Gentoo penguins through filters, summary statistics, maps, and visualizations. Users can compare penguins based on gender, physical characteristics, and the different islands they inhabit.
-
-[View the Palmers Penguins Explorer](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/tree/main/basic_streamlit_app)
+An interactive Streamlit app that...
 
 #### Machine Learning Streamlit App
 
@@ -21,7 +19,12 @@ This project built on the supervised machine learning techniques learned in Intr
 
 [View the Machine Learning Project](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/tree/main/MLStreamlitApp)
 
-[View the Live Streamlit App](https://farrell-ml-classifier.streamlit.app/)
+#### Palmer Penguins Streamlit App
+
+An interactive Streamlit app that allows users to explore Adelie, Chinstrap, and Gentoo penguins through filters, summary statistics, maps, and visualizations. Users can compare penguins based on gender, physical characteristics, and the different islands they inhabit.
+
+[View the Palmers Penguins Explorer](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/tree/main/basic_streamlit_app)
+
 
 ### Data Cleaning and Data Analysis Projects
 #### Tidy Data project - 2008 Olympic Medalists
