@@ -16,6 +16,12 @@ The project demonstrates how effective data cleaning and organization can improv
 - [View the Dataset](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/blob/main/TidyData-Project/olympics_08_medalists.csv)
 
 ## Project Features
+- Transformation of a wide-format dataset into a tidy, long-format dataset
+- Data cleaning and removal of missing medal entries
+- Separation of gender and sport into individual variables
+- Pivot tables comparing medal entries across sports, genders, and medal types
+- Bar charts, grouped bar charts, and heatmaps
+- Interpretation of medal distribution and dataset limitations
 
 ## Data and Data Preperation
 
@@ -34,6 +40,15 @@ According to Hadley Wickham's Tidy Data, the three main prinicples are:
 After cleaning, the dataset contains four main variables: medalist_name, medal, gender, and sport. Each variable has its own column, and each row represents an individual athlete's medal entry. Since the dataset focuses on athlete medal entries, these observations are organized into one table. This makes it easier to compare medal entries using pivot tables and visualizations.
 
 ### Before and After Cleaning
+
+| Characteristic | Original Dataset | Cleaned Dataset |
+|---|---|---|
+| Number of columns | 71 | 4 |
+| Data format | Wide | Long |
+| Gender and sport | Combined in column names | Separate variables |
+| Missing medal values | Present | Removed |
+| Unit of observation | Individual athlete | Individual athlete medal entry |
+| Ease of analysis | Difficult to aggregate | Easy to filter, group, and summarize |
 
 ## Methodology
 
