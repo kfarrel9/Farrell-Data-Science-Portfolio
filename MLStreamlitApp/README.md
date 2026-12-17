@@ -82,6 +82,10 @@ The model is evaluated using the testing dataset, which contains 20% of the orig
 
 The app displays an ROC curve to visualize the performance of the Decision Tree Classifier at different classification thresholds.
 
+<p align="center">
+  <img src="images/roc.png" width="600" alt="ROC Curve">
+</p>
+
 **Interpretations**
 
 An ROC curve closer to the upper-left corner indicates better classification performance. An AUC value approaching 1 reflects a stronger ability to differentiate between the two classes, whereas a value close to 0.5 suggests that the model performs no better than random guessing.
