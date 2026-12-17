@@ -32,7 +32,7 @@ adelie_tab, chinstrap_tab, gentoo_tab = st.tabs(["Adelie", "Chinstrap", "Gentoo"
 with adelie_tab:
 
     st.header("Adelie Penguins")
-    st.image("images/Adelie Penguin.png", width=300)
+    st.image("basic_streamlit_app/images/Adelie Penguin.png", width=300)
 
     # list of random adelie facts
     adelie_facts = ["Males build nests out of pebbles and will steal rocks from neighboring nests when nobody is looking.",
@@ -163,7 +163,7 @@ with chinstrap_tab:
 
     # introduce chinstrap penguins
     st.header("Chinstrap Penguins")
-    st.image("images/Chinstrap Penguin.png", width=300)
+    st.image("basic_streamlit_app/images/Chinstrap Penguin.png", width=300)
 
     # list of chinstrap penguin facts
     chinstrap_facts = [
@@ -270,7 +270,7 @@ with gentoo_tab:
 
     # introduce gentoo penuins
     st.header("Gentoo Penguins")
-    st.image("images/Gentoo Penguin.png", width=300)
+    st.image("basic_streamlit_app/images/Gentoo Penguin.png", width=300)
 
     # make list of fun facts about gentoo penguins
     gentoo_facts = ["Gentoo penguins are the fastest swimming penguins in the world!",
