@@ -1,6 +1,6 @@
 # Tidy Data Project: 2008 Olympic Medalists
 
-## TLDR (Too Long. Didn't Read)
+## TLDR (Too Long; Didn't Read)
 
 71 columns turned into 4! This project transforms a messy 2008 Olympic Medalists dataset into an organized, analysis-ready format using Python and Pandas. The cleaned data is then used to explore medal distribution across sports, genders, and medal types.
 
