@@ -24,7 +24,7 @@ This app allows users to better understand the differences between various pengu
 Users can interact with different features in each species tab, including filters, summary statistics, graphs, maps, and fun facts.
 
 ## Project Access
-- [View the Python Code](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/blob/main/basic_streamlit_app/main.py)
+- [View the Streamlit App](https://farrell-penguin-explorer.streamlit.app/)
 
 ## Project Features
 - Explore Adelie, Chinstrap, and Gentoo penguins in separate tabs
