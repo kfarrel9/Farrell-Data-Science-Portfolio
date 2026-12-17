@@ -144,7 +144,7 @@ Clusters that merge at lower heights on the dendrogram are more similar accordin
 One approach to choosing the number of principal components is to select the fewest number that together explain at least 90% of the original variance. The loadings help us understand which original features contribute the most to each principal component. Larger absolute loading values indicate a greater contribution, while positive and negative values indicate the direction of the contribution.
 
 <p align="center">
-  <img src="images/PCA.png" width="600" alt="PCA Explained Variance Bar Plot">
+  <img src="images/pca.png" width="600" alt="PCA Explained Variance Bar Plot">
 </p>
 
 ### Key Findings and Limitations
