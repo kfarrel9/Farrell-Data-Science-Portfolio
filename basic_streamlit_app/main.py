@@ -6,7 +6,7 @@ import random # allows use of random generation
 
 #########################################
 # Load the data
-penguins = pd.read_csv("data/penguins.csv")
+penguins = pd.read_csv("basic_streamlit_app/data/penguins.csv")
 
 # Title and description
 st.title("Palmer Penguins Explorer")
