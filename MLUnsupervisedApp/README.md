@@ -110,6 +110,10 @@ Since the models do not use a target variable, the app uses visualizations and d
 
 The elbow plot helps us determine a reasonable number of clusters. The goal is to find the point where the curve bends and begins to flatten out. After this point, adding more clusters provides smaller improvements in how closely the observations are grouped together.
 
+<p align="center">
+  <img src="images/kmeans.png" width="600" alt="K-means Cluster Scatterplot">
+</p>
+
 ### Hierarchical Clustering
 
 - Dendrogram: Shows how observations are progressively merged into larger clusters.
@@ -121,6 +125,10 @@ The elbow plot helps us determine a reasonable number of clusters. The goal is t
 **Interpretations**
 
 Clusters that merge at lower heights on the dendrogram are more similar according to the linkage method. Large vertical gaps between merges suggest possible locations to cut the dendrogram when choosing the number of clusters. Silhouette scores range from -1 to 1. A score closer to 1 indicates well-separated clusters, a score near 0 suggests observations are near cluster boundaries, and a negative score suggests observations may fit better in another cluster.
+
+<p align="center">
+  <img src="images/hierarchical.png" width="750" alt="Hierarchical Clustering Dendrogram">
+</p>
 
 ### Principal Component Analysis (PCA)
 
@@ -134,6 +142,10 @@ Clusters that merge at lower heights on the dendrogram are more similar accordin
 **Interpretations**
 
 One approach to choosing the number of principal components is to select the fewest number that together explain at least 90% of the original variance. The loadings help us understand which original features contribute the most to each principal component. Larger absolute loading values indicate a greater contribution, while positive and negative values indicate the direction of the contribution.
+
+<p align="center">
+  <img src="images/PCA.png" width="600" alt="PCA Explained Variance Bar Plot">
+</p>
 
 ### Key Findings and Limitations
 
