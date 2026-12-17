@@ -11,6 +11,8 @@ This repository serves as my Data Science portfolio for Fall 2026. It will conta
 
 An interactive Streamlit app that...
 
+[View the Unsupervised Machine Learning Project](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/tree/main/MLUnsupervisedApp)
+
 #### Machine Learning Streamlit App
 
 An interactive Streamlit app that allows users to upload their own CSV datasets (or use a sample breast cancer data set) to train a Decision Tree Classifier. Users are able to select a target variable, then they are able to adjust the max tree depth and minimum samples to split. The model's performance can than be viewed through accuracy, precision, recall, F1-score, AUC, and an ROC curve.
