@@ -110,8 +110,8 @@ X = df[feature_names]
 X = X.dropna()
 
 # Check that enough observations remain to perform clustering
-if len(X) < 3:
-    st.error("At least three complete observations are required.")
+if len(X) < 4:
+    st.error("At least four complete observations are required.")
     st.stop()
 
 
