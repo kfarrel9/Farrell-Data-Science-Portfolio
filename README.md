@@ -3,13 +3,15 @@
 ## About This Repository
 This repository serves as my Data Science portfolio for Fall 2026. It will contain projects and assignments that demonstrate skills I learn in Python, data visualization, and other data science techniques.
 
-## Featured Projects
+## At a Glance
 
 ### Streamlit Projects
 
 #### Unsupervised Streamlit App
 
-An interactive Streamlit app that...
+An interactive Streamlit app that allows users to upload their own CSV datasets (or use the provided Iris dataset) to explore K-means clustering, hierarchical clustering, and principal component analysis (PCA). Users can select numerical features, adjust model hyperparameters, and explore patterns within their data through visualizations and clustering tools.
+
+This project builds on the unsupervised machine learning techniques learned in Intro to Data Science, including feature standardization, clustering, dimensionality reduction, and hyperparameter selection. It also builds on my previous supervised machine learning app by exploring how machine learning can be used without a target variable.
 
 [View the Unsupervised Machine Learning Project](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio/tree/main/MLUnsupervisedApp)
 
